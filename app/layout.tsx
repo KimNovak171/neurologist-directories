@@ -78,7 +78,7 @@ export default function RootLayout({
         <div className="flex min-h-screen flex-col bg-surface text-foreground">
           <header className="w-full border-b-[3px] border-teal bg-teal text-white">
             <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-              <div className="flex items-center gap-6">
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
                 <Link
                   href="/"
                   className="text-[11px] font-bold tracking-[0.28em] sm:text-xs text-white hover:text-teal-soft transition-colors"
@@ -86,7 +86,7 @@ export default function RootLayout({
                 >
                   NeurologistDirectories.com
                 </Link>
-                <nav className="flex items-center gap-4" aria-label="Main navigation">
+                <nav className="flex flex-wrap items-center gap-x-4 gap-y-2" aria-label="Main navigation">
                   <Link
                     href="/"
                     className="text-xs font-medium text-white/90 hover:text-teal-soft transition-colors"
@@ -104,6 +104,12 @@ export default function RootLayout({
                     className="text-xs font-medium text-white/90 hover:text-teal-soft transition-colors"
                   >
                     Contact
+                  </Link>
+                  <Link
+                    href="/claim"
+                    className="inline-flex items-center rounded-full border-2 border-current px-4 py-1.5 font-semibold transition hover:opacity-80 text-xs text-white/90 hover:text-teal-soft"
+                  >
+                    Add or Edit Your Listing
                   </Link>
                   <Link
                     href="/advertise"
